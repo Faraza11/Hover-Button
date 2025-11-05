@@ -1,0 +1,106 @@
+body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: #0a0a0a;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .neon-button {
+            position: relative;
+            padding: 18px 40px;
+            font-size: 1.5rem;
+            color: #00f3ff;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            background: transparent;
+            border: 2px solid #00f3ff;
+            border-radius: 8px;
+            transition: 0.3s;
+            cursor: pointer;
+            
+            /* Glow Effect */
+            box-shadow: 
+                0 0 10px #00f3ff,
+                0 0 20px #00f3ff,
+                0 0 40px #00f3ff,
+                inset 0 0 10px #00f3ff;
+            
+            text-shadow: 0 0 5px #00f3ff;
+        }
+
+        .neon-button:hover {
+            background: #00f3ff;
+            color: #0a0a0a;
+            box-shadow: 
+                0 0 20px #00f3ff,
+                0 0 40px #00f3ff,
+                0 0 80px #00f3ff,
+                inset 0 0 20px rgba(255, 255, 255, 0.3);
+        }
+
+        /* Pulsing Animation */
+        @keyframes pulse {
+            0%, 100% {
+                box-shadow: 
+                    0 0 10px #00f3ff,
+                    0 0 20px #00f3ff,
+                    0 0 40px #00f3ff,
+                    inset 0 0 10px #00f3ff;
+            }
+            50% {
+                box-shadow: 
+                    0 0 20px #00f3ff,
+                    0 0 40px #00f3ff,
+                    0 0 80px #00f3ff,
+                    inset 0 0 20px rgba(255, 255, 255, 0.3);
+            }
+        }
+
+        .neon-button.pulse {
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        /* Alternative Purple Theme */
+        .neon-button.purple {
+            color: #b967ff;
+            border-color: #b967ff;
+            box-shadow: 
+                0 0 10px #b967ff,
+                0 0 20px #b967ff,
+                0 0 40px #b967ff,
+                inset 0 0 10px #b967ff;
+            text-shadow: 0 0 5px #b967ff;
+        }
+
+        .neon-button.purple:hover {
+            background: #b967ff;
+            color: #0a0a0a;
+            box-shadow: 
+                0 0 20px #b967ff,
+                0 0 40px #b967ff,
+                0 0 80px #b967ff;
+        }
+
+        @keyframes pulse-purple {
+            0%, 100% {
+                box-shadow: 
+                    0 0 10px #b967ff,
+                    0 0 20px #b967ff,
+                    0 0 40px #b967ff;
+            }
+            50% {
+                box-shadow: 
+                    0 0 20px #b967ff,
+                    0 0 40px #b967ff,
+                    0 0 80px #b967ff;
+            }
+        }
+
+        .neon-button.purple.pulse {
+            animation: pulse-purple 2s ease-in-out infinite;
+        }
